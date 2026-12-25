@@ -1,6 +1,4 @@
-## Hi there 👋
 
-<!--
 **17Zak-tall/17Zak-tall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 # Bonjour et bienvenue sur mon GitHub ! 
@@ -77,4 +75,4 @@ D'autres projets autour de l'analyse de données, de la modélisation prédictiv
 ##  Me retrouver
 
 - LinkedIn : [Mon profil LinkedIn](LIEN_LINKEDIN)
--->
+
