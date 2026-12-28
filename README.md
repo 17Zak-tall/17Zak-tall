@@ -1,6 +1,3 @@
-
-**17Zak-tall/17Zak-tall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 # Bonjour et bienvenue sur mon GitHub ! 
 
 ## Data Science | Mathématiques • Statistiques • Machine Learning
